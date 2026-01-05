@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free Business Tools & Resources - 100% Free tools, guides, and resources to grow your online business">
+    <title>Digital Services Hub - Make Money Online</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+        function trackEvent(event_name, event_data) {
+            gtag('event', event_name, event_data);
+        }
+    </script>
+    
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX"
+        crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- Header Ad Banner -->
+    <div class="header-ad">
+        <div class="container">
+            <div class="ad-banner-top" id="headerAd">
+                <p class="ad-label">Advertisement</p>
+                <div class="ad-placeholder">
+                    <p>Header Ad - 728x90</p>
+                    <small>High visibility ad placement</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>💰 ServiceHub</h2>
+                <span class="live-indicator">
+                    <span class="pulse"></span>
+                    <span id="visitorCount">1,234</span> online
+                </span>
+            </div>
+            <div class="nav-search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search services, tools...">
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tools">Free Tools</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#services">Resources</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="nav-toggle" id="navToggle">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-pulse">✨ New</span>
+                    <span>Join 50,000+ successful entrepreneurs</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Free Business Tools</span> & Resources to Grow Online
+                </h1>
+                <p class="hero-subtitle">Access free professional tools, guides, and resources to grow your online presence. Everything you need, completely free!</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="stat-value">50K+</div>
+                        <div class="stat-desc">Active Users</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-value">98%</div>
+                        <div class="stat-desc">Success Rate</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-value">24/7</div>
+                        <div class="stat-desc">Support</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#tools" class="btn btn-primary">
+                        <i class="fas fa-tools"></i> Use Free Tools
+                    </a>
+                    <a href="#blog" class="btn btn-secondary">
+                        <i class="fas fa-book"></i> Read Articles
+                    </a>
+                    <a href="#services" class="btn btn-outline-white">
+                        <i class="fas fa-lightbulb"></i> Free Resources
+                    </a>
+                </div>
+                
+                <!-- Email Signup in Hero -->
+                <div class="hero-email-signup">
+                    <h3>Get Free Business Tips Weekly</h3>
+                    <form class="hero-email-form" id="heroEmailForm">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-accent">Subscribe Free</button>
+                    </form>
+                    <small>✓ No spam. Unsubscribe anytime. Join 10,000+ subscribers.</small>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card card-1">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Analytics</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-rocket"></i>
+                    <span>Growth</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Business</span>
+                </div>
+                <div class="floating-card card-4">
+                    <i class="fas fa-dollar-sign"></i>
+                    <span>Revenue</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,60 C300,120 600,0 900,60 C1050,90 1125,30 1200,60 L1200,120 L0,120 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Main Content Wrapper with Sidebar -->
+    <div class="main-wrapper">
+        <!-- Sidebar Ads (Desktop) -->
+        <aside class="sidebar-ads">
+            <div class="sticky-sidebar">
+                <div class="sidebar-ad ad-vertical" id="sidebarAd1">
+                    <p class="ad-label">Advertisement</p>
+                    <div class="ad-placeholder vertical">
+                        <p>Sidebar Ad</p>
+                        <small>300x600</small>
+                    </div>
+                </div>
+                <div class="sidebar-ad ad-vertical" id="sidebarAd2" style="margin-top: 2rem;">
+                    <p class="ad-label">Advertisement</p>
+                    <div class="ad-placeholder vertical">
+                        <p>Sidebar Ad</p>
+                        <small>300x250</small>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Ad Space Section (Monetization) -->
+            <section class="ad-section">
+                <div class="container">
+                    <div class="ad-banner" id="adBanner">
+                        <p class="ad-label">Advertisement</p>
+                        <div class="ad-placeholder">
+                            <p>Leaderboard Ad - 728x90</p>
+                            <small>High CTR placement</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tools Section (New) -->
+            <section id="tools" class="tools-section">
+                <div class="container">
+                    <h2 class="section-title">
+                        <i class="fas fa-tools"></i> Free Business Tools
+                    </h2>
+                    <p class="section-subtitle">Powerful calculators and tools to help you grow</p>
+                    <div class="tools-grid">
+                        <div class="tool-card">
+                            <div class="tool-icon"><i class="fas fa-calculator"></i></div>
+                            <h3>ROI Calculator</h3>
+                            <p>Calculate return on investment for your marketing campaigns</p>
+                            <button class="btn btn-primary" onclick="openTool('roiTool'); return false;">Use Tool</button>
+                        </div>
+                        <div class="tool-card">
+                            <div class="tool-icon"><i class="fas fa-chart-pie"></i></div>
+                            <h3>SEO Checker</h3>
+                            <p>Analyze your website's SEO score and get recommendations</p>
+                            <button class="btn btn-primary" onclick="openTool('seoTool'); return false;">Use Tool</button>
+                        </div>
+                        <div class="tool-card">
+                            <div class="tool-icon"><i class="fas fa-keyboard"></i></div>
+                            <h3>Keyword Generator</h3>
+                            <p>Generate high-performing keywords for your content</p>
+                            <button class="btn btn-primary" onclick="openTool('keywordTool'); return false;">Use Tool</button>
+                        </div>
+                        <div class="tool-card">
+                            <div class="tool-icon"><i class="fas fa-link"></i></div>
+                            <h3>URL Shortener</h3>
+                            <p>Create short, trackable links for your campaigns</p>
+                            <button class="btn btn-primary" onclick="openTool('urlTool'); return false;">Use Tool</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- In-Content Ad -->
+            <section class="ad-section in-content">
+                <div class="container">
+                    <div class="ad-banner" id="inContentAd1">
+                        <p class="ad-label">Advertisement</p>
+                        <div class="ad-placeholder">
+                            <p>In-Content Ad - 728x90</p>
+                            <small>Strategic placement for maximum engagement</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section id="services" class="services">
+                <div class="container">
+                    <h2 class="section-title">
+                        <i class="fas fa-lightbulb"></i> Free Resources & Guides
+                    </h2>
+                    <p class="section-subtitle">Access free guides, templates, and resources to help you succeed</p>
+                    <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📚</div>
+                    <h3>Free SEO Guide</h3>
+                    <p>Complete guide to improve your search engine rankings</p>
+                    <div class="service-price">100% Free</div>
+                    <button class="btn btn-outline">Read Guide</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📝</div>
+                    <h3>Content Templates</h3>
+                    <p>Free templates for blogs, social media, and emails</p>
+                    <div class="service-price">100% Free</div>
+                    <button class="btn btn-outline">Download</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Marketing Checklists</h3>
+                    <p>Step-by-step checklists for your marketing campaigns</p>
+                    <div class="service-price">100% Free</div>
+                    <button class="btn btn-outline">Get Checklist</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Design Resources</h3>
+                    <p>Free design templates, icons, and graphics</p>
+                    <div class="service-price">100% Free</div>
+                    <button class="btn btn-outline">Browse</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Social Media Tips</h3>
+                    <p>Free strategies to grow your social media presence</p>
+                    <div class="service-price">100% Free</div>
+                    <button class="btn btn-outline">Learn More</button>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💡</div>
+                    <h3>Business Ideas</h3>
+                    <p>Free business ideas and startup guides</p>
+                    <div class="service-price">100% Free</div>
+                    <button class="btn btn-outline">Explore</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section (New) -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-quote-left"></i> What Our Clients Say
+            </h2>
+            <div class="testimonials-carousel">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"ServiceHub transformed our business! We saw a 300% increase in revenue within 3 months. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JD</div>
+                            <div class="author-info">
+                                <strong>John Doe</strong>
+                                <span>CEO, TechStart Inc.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"The free tools and resources are amazing! I use them daily and they've helped grow my business!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SM</div>
+                            <div class="author-info">
+                                <strong>Sarah Miller</strong>
+                                <span>Marketing Director</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Best investment we've made. The ROI calculator alone saved us thousands in wasted ad spend!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MJ</div>
+                            <div class="author-info">
+                                <strong>Mike Johnson</strong>
+                                <span>Entrepreneur</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section (New) -->
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-blog"></i> Latest Articles & Tips
+            </h2>
+            <p class="section-subtitle">Stay updated with the latest trends and strategies</p>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Marketing</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>10 Ways to Increase Your Online Revenue in 2024</h3>
+                        <p>Discover proven strategies to boost your online earnings and grow your business...</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 2 days ago</span>
+                            <span><i class="fas fa-eye"></i> 1.2K views</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">SEO</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Ultimate SEO Guide for Beginners</h3>
+                        <p>Learn the fundamentals of SEO and how to rank your website on Google's first page...</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 5 days ago</span>
+                            <span><i class="fas fa-eye"></i> 2.5K views</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Business</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>How to Build a Profitable Online Business</h3>
+                        <p>Step-by-step guide to creating a sustainable online business from scratch...</p>
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 1 week ago</span>
+                            <span><i class="fas fa-eye"></i> 3.8K views</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- In-Content Ad 2 -->
+    <section class="ad-section in-content">
+        <div class="container">
+            <div class="ad-banner" id="inContentAd2">
+                <p class="ad-label">Advertisement</p>
+                <div class="ad-placeholder">
+                    <p>In-Content Ad - 728x90</p>
+                    <small>High engagement placement</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Free Section -->
+    <section class="why-free-section">
+        <div class="container">
+            <h2 class="section-title">Why Everything is Free?</h2>
+            <p class="section-subtitle">We're supported by ads, so you can access all tools and resources completely free!</p>
+            <div class="why-free-grid">
+                <div class="why-free-card">
+                    <div class="why-free-icon">💰</div>
+                    <h3>100% Free Forever</h3>
+                    <p>All tools, guides, and resources are completely free. No hidden costs, no subscriptions.</p>
+                </div>
+                <div class="why-free-card">
+                    <div class="why-free-icon">🚀</div>
+                    <h3>Ad-Supported</h3>
+                    <p>We keep everything free by showing ads. Your support through viewing ads helps us maintain this service.</p>
+                </div>
+                <div class="why-free-card">
+                    <div class="why-free-icon">✨</div>
+                    <h3>No Signup Required</h3>
+                    <p>Start using tools immediately. No registration, no email required. Just use and enjoy!</p>
+                </div>
+                <div class="why-free-card">
+                    <div class="why-free-icon">📈</div>
+                    <h3>Regular Updates</h3>
+                    <p>We constantly add new free tools and resources. Check back often for new features!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Affiliate Section (Monetization) -->
+    <section class="affiliate-section">
+        <div class="container">
+            <h2 class="section-title">Recommended Tools & Resources</h2>
+            <div class="affiliate-grid">
+                <div class="affiliate-card">
+                    <div class="affiliate-badge">Recommended</div>
+                    <h3>Hosting Service</h3>
+                    <p>Get reliable web hosting with 99.9% uptime</p>
+                    <a href="#" class="affiliate-link" target="_blank">Get Hosting →</a>
+                </div>
+                <div class="affiliate-card">
+                    <div class="affiliate-badge">Top Pick</div>
+                    <h3>Domain Registrar</h3>
+                    <p>Register your domain at the best prices</p>
+                    <a href="#" class="affiliate-link" target="_blank">Buy Domain →</a>
+                </div>
+                <div class="affiliate-card">
+                    <div class="affiliate-badge">Popular</div>
+                    <h3>Email Marketing</h3>
+                    <p>Professional email marketing platform</p>
+                    <a href="#" class="affiliate-link" target="_blank">Try Free →</a>
+                </div>
+            </div>
+            <p class="affiliate-note">* These are affiliate links. We may earn a commission at no extra cost to you.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About ServiceHub</h2>
+                <p>We're a digital services platform dedicated to helping businesses and entrepreneurs succeed online. Our mission is to provide high-quality tools, services, and resources that drive growth and revenue.</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">10K+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Satisfaction Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <strong>Email:</strong> contact@servicehub.com
+                    </div>
+                    <div class="info-item">
+                        <strong>Phone:</strong> +1 (555) 123-4567
+                    </div>
+                    <div class="info-item">
+                        <strong>Hours:</strong> Mon-Fri 9AM-6PM EST
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        </main>
+    </div>
+
+    <!-- Privacy Policy Modal -->
+    <div id="privacyPolicy" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('privacyPolicy')">&times;</button>
+            <h2>Privacy Policy</h2>
+            <p><strong>Last Updated: January 3, 2026</strong></p>
+            <h3>1. Information We Collect</h3>
+            <p>We collect information you voluntarily provide (name, email, contact details) through forms. We also automatically collect usage data via Google Analytics including IP address, device type, and browsing behavior.</p>
+            <h3>2. How We Use Your Information</h3>
+            <ul><li>To send you newsletters and email updates (with your consent)</li><li>To improve our website and services</li><li>To display personalized ads through Google AdSense</li><li>To analyze website traffic</li></ul>
+            <h3>3. Advertising & Cookies</h3>
+            <p>We use Google AdSense and other ad networks. These partners use cookies to show targeted ads. You can opt out via Google's Ad Settings.</p>
+            <h3>4. Third-Party Links</h3>
+            <p>Our site contains affiliate links. We earn commissions when you purchase through these links at no extra cost to you.</p>
+            <h3>5. Data Protection</h3>
+            <p>We implement security measures to protect your information. However, no method is 100% secure.</p>
+            <h3>6. Your Rights</h3>
+            <p>You have the right to access, modify, or delete your personal data. Contact us at contact@servicehub.com.</p>
+            <h3>7. Contact Us</h3>
+            <p>For privacy questions, email: <strong>privacy@servicehub.com</strong></p>
+        </div>
+    </div>
+    
+    <!-- Tool Modals -->
+    
+    <!-- ROI Calculator Tool -->
+    <div id="roiTool" class="tool-modal hidden">
+        <div class="tool-modal-content">
+            <button class="tool-close" onclick="closeTool('roiTool')">&times;</button>
+            <h2>📊 ROI Calculator</h2>
+            <p>Calculate return on investment for your marketing campaigns</p>
+            <div class="tool-form">
+                <div class="form-group">
+                    <label>Investment Amount ($)</label>
+                    <input type="number" id="roiInvestment" placeholder="1000" min="0">
+                </div>
+                <div class="form-group">
+                    <label>Return Amount ($)</label>
+                    <input type="number" id="roiReturn" placeholder="3000" min="0">
+                </div>
+                <button class="btn btn-primary" onclick="calculateROI()">Calculate ROI</button>
+            </div>
+            <div id="roiResult" class="tool-result hidden">
+                <h3>Your ROI: <span id="roiPercentage">0%</span></h3>
+                <p>Net Profit: $<span id="roiProfit">0</span></p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- SEO Checker Tool -->
+    <div id="seoTool" class="tool-modal hidden">
+        <div class="tool-modal-content">
+            <button class="tool-close" onclick="closeTool('seoTool')">&times;</button>
+            <h2>🔍 SEO Checker</h2>
+            <p>Analyze your website's SEO score and get recommendations</p>
+            <div class="tool-form">
+                <div class="form-group">
+                    <label>Website URL</label>
+                    <input type="url" id="seoUrl" placeholder="https://yoursite.com">
+                </div>
+                <div class="form-group">
+                    <label>Page Title</label>
+                    <input type="text" id="seoTitle" placeholder="Your page title">
+                </div>
+                <div class="form-group">
+                    <label>Meta Description</label>
+                    <textarea id="seoDescription" placeholder="Your meta description" rows="2"></textarea>
+                </div>
+                <button class="btn btn-primary" onclick="checkSEO()">Check SEO Score</button>
+            </div>
+            <div id="seoResult" class="tool-result hidden">
+                <h3>SEO Score: <span id="seoScore">0</span>/100</h3>
+                <ul id="seoRecommendations"></ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Keyword Generator Tool -->
+    <div id="keywordTool" class="tool-modal hidden">
+        <div class="tool-modal-content">
+            <button class="tool-close" onclick="closeTool('keywordTool')">&times;</button>
+            <h2>⌨️ Keyword Generator</h2>
+            <p>Generate high-performing keywords for your content</p>
+            <div class="tool-form">
+                <div class="form-group">
+                    <label>Main Keyword</label>
+                    <input type="text" id="mainKeyword" placeholder="e.g., digital marketing">
+                </div>
+                <button class="btn btn-primary" onclick="generateKeywords()">Generate Keywords</button>
+            </div>
+            <div id="keywordResult" class="tool-result hidden">
+                <h3>Suggested Keywords:</h3>
+                <ul id="keywordList"></ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- URL Shortener Tool -->
+    <div id="urlTool" class="tool-modal hidden">
+        <div class="tool-modal-content">
+            <button class="tool-close" onclick="closeTool('urlTool')">&times;</button>
+            <h2>🔗 URL Shortener</h2>
+            <p>Create short, trackable links for your campaigns</p>
+            <div class="tool-form">
+                <div class="form-group">
+                    <label>Long URL</label>
+                    <input type="url" id="longUrl" placeholder="https://example.com/very/long/url">
+                </div>
+                <div class="form-group">
+                    <label>Custom Alias (optional)</label>
+                    <input type="text" id="urlAlias" placeholder="mycampaign">
+                </div>
+                <button class="btn btn-primary" onclick="shortenUrl()">Shorten URL</button>
+            </div>
+            <div id="urlResult" class="tool-result hidden">
+                <h3>Short URL:</h3>
+                <div class="short-url-display">
+                    <input type="text" id="shortUrlOutput" readonly>
+                    <button class="btn btn-secondary" onclick="copyToClipboard('shortUrlOutput')">Copy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms of Service Modal -->
+    <div id="termsOfService" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('termsOfService')">&times;</button>
+            <h2>Terms of Service</h2>
+            <p><strong>Last Updated: January 3, 2026</strong></p>
+            <h3>1. Acceptance of Terms</h3>
+            <p>By using ServiceHub, you agree to comply with these terms. If you do not agree, please do not use our website.</p>
+            <h3>2. Use License</h3>
+            <p>We grant you a limited license to use our website for personal, non-commercial purposes. You may not reproduce or exploit content without permission.</p>
+            <h3>3. Disclaimer of Warranties</h3>
+            <p>Our website and tools are provided "as is" without warranties. We do not guarantee accuracy or fitness for specific purposes.</p>
+            <h3>4. Limitation of Liability</h3>
+            <p>ServiceHub is not liable for any damages resulting from your use of the website or services.</p>
+            <h3>5. Intellectual Property</h3>
+            <p>All content, logos, and designs are owned by ServiceHub. Unauthorized use is prohibited.</p>
+            <h3>6. Affiliate Disclosure</h3>
+            <p>We earn commissions through affiliate links. This does not affect pricing to you.</p>
+            <h3>7. Contact</h3>
+            <p>Questions? Email: <strong>legal@servicehub.com</strong></p>
+        </div>
+    </div>
+
+    <!-- Newsletter Popup -->
+    <div class="newsletter-popup" id="newsletterPopup">
+        <div class="popup-content">
+            <button class="popup-close" id="closePopup">&times;</button>
+            <div class="popup-icon">📧</div>
+            <h3>Get Weekly Tips & Updates</h3>
+            <p>Join 10,000+ subscribers and get exclusive business tips delivered to your inbox</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe Free</button>
+            </form>
+            <small>No spam. Unsubscribe anytime.</small>
+        </div>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-button" id="chatButton">
+            <i class="fas fa-comments"></i>
+            <span class="chat-badge">1</span>
+        </div>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <h4>Live Support</h4>
+                <button class="chat-close" id="chatClose">&times;</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-message bot">
+                    <p>Hi! How can we help you today? 👋</p>
+                </div>
+            </div>
+            <div class="chat-input-container">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button id="chatSend"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Footer Ad -->
+            <div class="footer-ad">
+                <div class="ad-banner" id="footerAd">
+                    <p class="ad-label">Advertisement</p>
+                    <div class="ad-placeholder">
+                        <p>Footer Ad - 728x90</p>
+                        <small>Final impression before exit</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ServiceHub</h3>
+                    <p>Your trusted partner for digital success.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#tools">Free Tools</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#tools">Free Tools</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">API Docs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#" onclick="openModal('privacyPolicy'); return false;">Privacy Policy</a></li>
+                        <li><a href="#" onclick="openModal('termsOfService'); return false;">Terms of Service</a></li>
+                        <li><a href="#">Affiliate Disclosure</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Get the latest updates and tips</p>
+                    <form class="footer-newsletter" id="footerNewsletter">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ServiceHub. All rights reserved. | Made with <i class="fas fa-heart"></i> for entrepreneurs</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
